@@ -1,0 +1,26 @@
+[project]
+name = "Tutorial_18_Deployment_To_VPS"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "asyncpg>=0.30.0",
+    "aiosmtplib>=5.1.2",
+    "aiosqlite>=0.22.1",
+    "alembic>=1.19.1",
+    "boto3>=1.43.69",
+    "fastapi[standard]>=0.138.2",
+    "pillow>=12.3.0",
+    "psycopg[binary]>=3.3.4",
+    "pwdlib[argon2]>=0.3.0",
+    "pydantic-settings>=2.14.2",
+    "pyjwt>=2.13.0",
+    "sqlalchemy>=2.0.51",
+]
+
+[dependency-groups]
+dev = [
+    "moto[s3]>=5.2.2",
+    "pytest>=9.1.1",
+]
